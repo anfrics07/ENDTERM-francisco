@@ -1,50 +1,68 @@
-
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encuentra cuidadores de confianza para tu mascota con HappyPaws.">
+  <title>HappyPaws | Cuidamos de quienes más quieres</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
 <header class="site-header">
-  <a class="brand" href="#inicio">
-    <span class="brand-mark">🐾</span>Happy<span class="brand-green">Paws</span>
-  </a>
-
-  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-
+  <a class="brand" href="#inicio"><span class="brand-mark">🐾</span>Happy<span class="brand-green">Paws</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav class="main-nav" id="mainNav">
-    <a class="active" href="#inicio">Inicio</a>
-    <a href="#cuidadores">Cuidadores</a>
-    <a href="#servicios">Servicios</a>
-    <a href="#como-funciona">Cómo funciona</a>
-    <a class="nav-button" href="#contacto">Contacto</a>
+    <a class="active" href="#inicio">Inicio</a><a href="#cuidadores">Cuidadores</a><a href="#servicios">Servicios</a><a href="#como-funciona">Cómo funciona</a><a class="nav-button" href="#contacto">Contacto</a>
   </nav>
 </header>
-
 <main>
-
 <section class="hero" id="inicio">
-  <div class="hero-content">
-    <p class="eyebrow">SU TRANQUILIDAD ES LA NUESTRA</p>
-
-    <h1>Tu mascota, en <span>buenas manos.</span></h1>
-
-    <p class="hero-text">
-      Encuentra personas de confianza que cuiden de tu mejor amigo cuando tú no puedas estar.
-    </p>
-
-    <a class="primary-button" href="#buscar">
-      Encuentra un cuidador <span>→</span>
-    </a>
-  </div>
-
-  <div class="hero-photo">
-    <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1100&q=85" alt="Perro disfrutando al aire libre">
-
-    <div class="photo-note">
-      <span class="note-icon">♥</span>
-      <span>
-        <strong>Como en casa</strong>
-        <small>Cuidados con cariño</small>
-      </span>
-    </div>
-  </div>
+  <div class="hero-content"><p class="eyebrow">SU TRANQUILIDAD ES LA NUESTRA</p><h1>Tu mascota, en <span>buenas manos.</span></h1><p class="hero-text">Encuentra personas de confianza que cuiden de tu mejor amigo cuando tú no puedas estar.</p><a class="primary-button" href="#buscar">Encuentra un cuidador <span>→</span></a></div>
+  <div class="hero-photo"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1100&q=85" alt="Perro disfrutando al aire libre"><div class="photo-note"><span class="note-icon">♥</span><span><strong>Como en casa</strong><small>Cuidados con cariño</small></span></div></div>
 </section>
-
+<section class="search-section" id="buscar">
+  <div class="section-heading"><p class="eyebrow">EMPIEZA AQUÍ</p><h2>Busca el cuidador ideal</h2><p>Cuéntanos qué necesitas y encuentra la mejor opción para tu mascota.</p></div>
+  <form class="search-box" id="searchForm">
+    <label class="field"><span>¿Dónde lo necesitas?</span><input type="text" id="locationInput" placeholder="Ej. Torrevieja"></label>
+    <label class="field"><span>Tipo de mascota</span><select id="petSelect"><option value="todos">Todas las mascotas</option><option value="Perro">Perro</option><option value="Gato">Gato</option><option value="Otros">Otros</option></select></label>
+    <label class="field"><span>Tipo de cuidado</span><select id="serviceSelect"><option value="todos">Cualquier servicio</option><option value="En tu casa">En tu casa</option><option value="En casa del cuidador">En casa del cuidador</option><option value="Paseos">Paseos</option></select></label>
+    <button class="primary-button search-button" type="submit">Buscar cuidadores <span>⌕</span></button>
+  </form><p class="search-message" id="searchMessage" aria-live="polite"></p>
+</section>
+<section class="caregivers section-wrap" id="cuidadores">
+  <div class="section-heading heading-row"><div><p class="eyebrow">PERSONAS DE CONFIANZA</p><h2>Cuidadores destacados</h2><p>Conoce a algunas personas que estarán encantadas de cuidar de tu mascota.</p></div><a class="text-link" href="#buscar">Buscar todos →</a></div>
+  <div class="caregiver-grid" id="caregiverGrid">
+    <article class="caregiver-card" data-pet="Perro" data-service="En tu casa Paseos" data-city="Torrevieja Alicante">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="Laura, cuidadora"><span class="availability">Disponible</span></div>
+      <div class="card-content"><div class="card-title-row"><h3>Laura M.</h3><span class="rating">★ 5,0</span></div><p class="card-location">⌖ Torrevieja, Alicante</p><p class="card-description">Me encantan los animales. Tengo experiencia cuidando perros y dando paseos.</p><div class="card-bottom"><span>Desde <strong>15 €</strong> / día</span><button class="outline-button details-button" data-name="Laura M." data-info="Cuida perros en tu domicilio y ofrece paseos. Tiene experiencia y disponibilidad entre semana." type="button">Ver perfil</button></div></div>
+    </article>
+    <article class="caregiver-card" data-pet="Gato Perro" data-service="En casa del cuidador" data-city="Alicante">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Carlos, cuidador"><span class="availability">Disponible</span></div>
+      <div class="card-content"><div class="card-title-row"><h3>Carlos R.</h3><span class="rating">★ 4,9</span></div><p class="card-location">⌖ Alicante</p><p class="card-description">Ofrezco un ambiente tranquilo y seguro para que tu mascota se sienta como en casa.</p><div class="card-bottom"><span>Desde <strong>12 €</strong> / día</span><button class="outline-button details-button" data-name="Carlos R." data-info="Aloja perros y gatos en su domicilio. Ofrece atención durante el día y la noche." type="button">Ver perfil</button></div></div>
+    </article>
+    <article class="caregiver-card" data-pet="Gato Otros" data-service="En tu casa" data-city="Torrevieja Guardamar">
+      <div class="card-photo"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80" alt="Marta, cuidadora"><span class="availability">Disponible</span></div>
+      <div class="card-content"><div class="card-title-row"><h3>Marta G.</h3><span class="rating">★ 5,0</span></div><p class="card-location">⌖ Torrevieja, Alicante</p><p class="card-description">Puedo visitar tu casa para alimentar, acompañar y cuidar de tus gatos.</p><div class="card-bottom"><span>Desde <strong>10 €</strong> / día</span><button class="outline-button details-button" data-name="Marta G." data-info="Visita el domicilio del propietario para cuidar gatos y otros animales pequeños." type="button">Ver perfil</button></div></div>
+    </article>
+  </div><p class="empty-message" id="emptyMessage" hidden>No hemos encontrado cuidadores con esos filtros. Prueba con otra búsqueda.</p>
+</section>
+<section class="services section-wrap" id="servicios"><div class="section-heading centered"><p class="eyebrow">CUIDADOS PARA CADA NECESIDAD</p><h2>¿Qué necesita tu mascota?</h2><p>Elige el tipo de cuidado que mejor se adapte a vuestro día a día.</p></div><div class="service-grid">
+  <article class="service-card"><div class="service-icon">⌂</div><h3>En tu casa</h3><p>El cuidador se desplaza a tu domicilio para que tu mascota siga en su entorno habitual.</p></article>
+  <article class="service-card"><div class="service-icon">♡</div><h3>En casa del cuidador</h3><p>Tu mascota se queda en un hogar preparado para recibirla durante tu ausencia.</p></article>
+  <article class="service-card"><div class="service-icon">♧</div><h3>Paseos</h3><p>Personas disponibles para sacar a pasear a tu perro y darle un rato de actividad.</p></article>
+</div></section>
+<section class="how-section" id="como-funciona"><div class="how-inner"><div><p class="eyebrow">FÁCIL Y SENCILLO</p><h2>Encontrar cuidador es muy fácil</h2><p class="how-intro">En unos pocos pasos puedes encontrar a alguien que cuide de tu mascota.</p></div><div class="steps">
+  <div class="step"><span>1</span><div><h3>Busca</h3><p>Indica tu ubicación y qué tipo de mascota tienes.</p></div></div>
+  <div class="step"><span>2</span><div><h3>Compara</h3><p>Consulta los perfiles y elige el cuidador que más te guste.</p></div></div>
+  <div class="step"><span>3</span><div><h3>Contacta</h3><p>Solicita información y acuerda los detalles del cuidado.</p></div></div>
+</div></div></section>
+<section class="weather-section section-wrap"><div class="weather-card"><div><p class="eyebrow">UN CONSEJO PARA EL PASEO</p><h2>Consulta el tiempo</h2><p>Comprueba la previsión meteorológica antes de organizar los paseos de tu mascota.</p></div><form id="weatherForm" class="weather-form"><label for="weatherCity">Ciudad</label><div class="weather-input-row"><input id="weatherCity" type="text" placeholder="Ej. Alicante" value="Alicante"><button class="primary-button" type="submit">Consultar</button></div><p id="weatherResult" class="weather-result" aria-live="polite">Introduce una ciudad para consultar el tiempo.</p></form></div></section>
+<section class="contact-section section-wrap" id="contacto"><div><p class="eyebrow">¿TIENES DUDAS?</p><h2>Estamos aquí para ayudarte</h2><p>Si necesitas más información sobre HappyPaws, puedes enviarnos un mensaje.</p></div><a class="primary-button" href="mailto:happypaws@example.com">Contactar →</a></section>
 </main>
+<footer class="site-footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">🐾</span>Happy<span class="brand-green">Paws</span></a><p>Un cuidado lleno de cariño para los que más quieres.</p><span class="footer-copy">© 2026 HappyPaws · Proyecto educativo de DAM</span></footer>
+<div class="modal" id="profileModal" aria-hidden="true"><div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Cerrar ventana">×</button><p class="eyebrow">PERFIL DEL CUIDADOR</p><h2 id="modalTitle">Cuidador</h2><p id="modalInfo"></p><a class="primary-button" href="mailto:happypaws@example.com">Solicitar información</a></div></div>
+</body></html>
